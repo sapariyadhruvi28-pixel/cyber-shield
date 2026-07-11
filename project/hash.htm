@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hash Generator - Cyber Shield</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="password-page">
+<div id="loader">
+
+    <div class="spinner"></div>
+
+    <h2>Cyber Shield</h2>
+
+    <p>Loading Security Tools...</p>
+
+</div>
+<div class="page-container">
+
+<h1 class="page-title">#️⃣ Hash Generator</h1>
+
+<p class="page-subtitle">
+Generate SHA-256 Hash Instantly
+</p>
+
+<a href="../index.html" class="back-btn">
+⬅ Back to Home
+</a>
+
+<div class="tool-card">
+
+<h2>Enter Text</h2>
+
+<textarea
+id="hashInput"
+rows="6"
+placeholder="Type anything here..."
+onkeyup="countCharacters()"></textarea>
+
+<p>
+Characters :
+<span id="charCount">0</span>
+</p>
+
+<button onclick="generateHash()">
+#️⃣ Generate Hash
+</button>
+
+<button onclick="copyHash()">
+📋 Copy Hash
+</button>
+
+<button onclick="clearHash()">
+🗑 Clear
+</button>
+
+<h3 id="hashResult"></h3>
+
+</div>
+
+<div class="tool-card">
+
+<h2>About SHA-256</h2>
+
+<p>
+
+SHA-256 is one of the most secure cryptographic hash algorithms.
+
+It converts any text into a fixed-length 256-bit hash.
+
+</p>
+
+</div>
+
+</div>
+<footer class="footer">
+
+    <p>
+        © 2026 Cyber Shield | Developed by Dhruvi sapariya
+    </p>
+
+</footer>
+
+<script src="../script.js"></script>
+
+</body>
+
+</html>

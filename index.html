@@ -1,0 +1,276 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>Cyber Shield</title>
+    <p>
+Protecting Users Through
+Modern Cyber Security Tools
+</p>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>CYBER SHIELD</h1>
+    <p>Cyber Security Toolkit</p>
+
+    <button>Password Strength Checker</button>
+    <button>Password Generator</button>
+    <button>Hash Generator</button>
+    <button>URL Safety Checker</button>
+    <button>File Encryption</button>
+<hr>
+
+<h2>Password Strength Checker</h2>
+
+<input type="password" id="password" placeholder="Enter Password">
+
+<button onclick="checkPassword()">Check Strength</button>
+
+<h3 id="result"></h3>
+<hr>
+
+<h2>Password Generator</h2>
+
+<button onclick="generatePassword()">
+    Generate Strong Password
+</button>
+
+<h3 id="generatedPassword"></h3>
+<hr>
+
+<h2>SHA-256 Hash Generator</h2>
+
+<input type="text" id="hashInput" placeholder="Enter Text">
+
+<button onclick="generateHash()">
+    Generate Hash
+</button>
+
+<h3 id="hashResult"></h3>
+<hr>
+
+<h2>URL Safety Checker</h2>
+
+<input type="text" id="urlInput" placeholder="Enter URL">
+
+<button onclick="checkURL()">
+    Check URL
+</button>
+
+<h3 id="urlResult"></h3>
+<hr>
+
+<h2>Text Encryption & Decryption</h2>
+
+<textarea id="plainText" rows="5" cols="50"
+placeholder="Enter Text"></textarea>
+
+<br><br>
+
+<button onclick="encryptText()">
+Encrypt
+</button>
+
+<button onclick="decryptText()">
+Decrypt
+</button>
+
+<h3 id="encryptionResult"></h3>
+<footer>
+    <hr>
+    <p>
+        Cyber Shield © 2025
+        <br>
+        Developed by Your Name
+    </p>
+</footer>
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html> -->
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Cyber Shield</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+
+        <div class="logo">
+            <img src="images/logo.png" alt="Cyber Shield Logo">
+            <span>Cyber Shield</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="project/password.html">Password</a></li>
+            <li><a href="project/hash.htm">Hash</a></li>
+            <li><a href="project/url.html">URL</a></li>
+            <li><a href="project/encryption.html">Encryption</a></li>
+            <li><a href="project/about.html">About</a></li>
+            <li><a href="project/contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+    <div id="loader">
+
+        <div class="spinner"></div>
+
+        <h2>Cyber Shield</h2>
+
+        <p>Loading Security Tools...</p>
+
+    </div>
+
+    <div class="container">
+
+        <div class="hero">
+
+            <div class="hero-text">
+
+                <h1>CYBER SHIELD</h1>
+
+                <p id="typing"></p>
+
+                <a href="project/password.html" class="hero-btn">
+                    🚀 Get Started
+                </a>
+
+            </div>
+
+            <div class="hero-icon">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <section class="dashboard">
+
+                <div class="dash-box">
+
+                    <h2><i class="fa-solid fa-circle-check"></i> System Status</h2>
+
+                    <h3>Protected</h3>
+
+                </div>
+
+                <div class="dash-box">
+
+                    <h2><i class="fa-solid fa-key"></i> Password Security</h2>
+
+                    <h3>Active</h3>
+
+                </div>
+
+                <div class="dash-box">
+
+                    <h2><i class="fa-solid fa-globe"></i> URL Scanner</h2>
+
+                    <h3>Ready</h3>
+
+                </div>
+
+                <div class="dash-box">
+
+                    <h2><i class="fa-solid fa-lock"></i> Encryption</h2>
+
+                    <h3>Enabled</h3>
+
+                </div>
+
+            </section>
+        </div>
+        <div class="card-container">
+
+            <a href="project/password.html" class="card">
+                <div>
+                    <h3><i class="fa-solid fa-key"></i> Password Security</h3>
+                    <p>Check password strength and generate secure passwords.</p>
+                </div>
+                <span class="open-btn">Open Tool →</span>
+            </a>
+
+            <a href="project/hash.htm" class="card">
+                <div>
+                    <h3><i class="fa-solid fa-fingerprint"></i> Hash Generator</h3>
+                    <p>Create SHA-256 secure hashes instantly.</p>
+                </div>
+                <span class="open-btn">Open Tool →</span>
+            </a>
+
+            <a href="project/url.html" class="card">
+                <div>
+                    <h3><i class="fa-solid fa-globe"></i> URL Checker</h3>
+                    <p>Detect suspicious or unsafe website links.</p>
+                </div>
+                <span class="open-btn">Open Tool →</span>
+            </a>
+
+            <a href="project/encryption.html" class="card">
+                <div>
+                    <h3><i class="fa-solid fa-lock"></i> Encryption Tool</h3>
+                    <p>Encrypt and decrypt text securely.</p>
+                </div>
+                <span class="open-btn">Open Tool →</span>
+            </a>
+
+            <a href="project/about.html" class="card">
+                <div>
+                    <h3><i class="fa-solid fa-circle-info"></i> About Project</h3>
+                    <p>Know the objectives and features of Cyber Shield.</p>
+                </div>
+                <span class="open-btn">Open Tool →</span>
+            </a>
+
+            <a href="project/contact.html" class="card">
+                <div>
+                    <h3><i class="fa-solid fa-envelope"></i> Contact Us</h3>
+                    <p>Get in touch with our Cyber Shield team.</p>
+                </div>
+                <span class="open-btn">Open Tool →</span>
+            </a>
+        </div>
+
+    </div>
+    <div class="stats">
+
+        <div class="stat-box">
+            <h2>500+</h2>
+            <p>Passwords Checked</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>1000+</h2>
+            <p>URLs Scanned</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>750+</h2>
+            <p>Hashes Generated</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>300+</h2>
+            <p>Encryptions</p>
+        </div>
+
+    </div>
+    <footer class="footer">
+
+        <p>
+            © 2026 Cyber Shield | Developed by Dhruvi sapariya
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

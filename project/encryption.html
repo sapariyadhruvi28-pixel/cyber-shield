@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encryption Tool - Cyber Shield</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="password-page">
+    <div id="loader">
+
+    <div class="spinner"></div>
+
+    <h2>Cyber Shield</h2>
+
+    <p>Loading Security Tools...</p>
+
+</div>
+
+<div class="page-container">
+
+<h1 class="page-title">🔒 Encryption Tool</h1>
+
+<p class="page-subtitle">
+Encrypt and Decrypt your text securely using Base64.
+</p>
+
+<a href="../index.html" class="back-btn">
+⬅ Back to Home
+</a>
+
+<div class="tool-card">
+
+<h2>Enter Text</h2>
+
+<textarea
+id="plainText"
+rows="6"
+placeholder="Type your text here..."></textarea>
+
+<button onclick="encryptText()">
+🔒 Encrypt
+</button>
+
+<button onclick="decryptText()">
+🔓 Decrypt
+</button>
+
+<button onclick="copyEncrypted()">
+📋 Copy Result
+</button>
+
+<button onclick="clearEncryption()">
+🗑 Clear
+</button>
+
+<h3 id="encryptionResult"></h3>
+
+</div>
+
+<div class="tool-card">
+
+<h2>About Encryption</h2>
+
+<p>
+
+Base64 converts text into another format for safe transfer.
+It is useful for encoding data, but it is <b>not a replacement for strong encryption</b>.
+
+</p>
+
+</div>
+
+</div>
+<footer class="footer">
+
+    <p>
+        © 2026 Cyber Shield | Developed by Dhruvi sapariya
+    </p>
+
+</footer>
+<script src="../script.js"></script>
+
+</body>
+</html>
