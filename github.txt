@@ -1,3 +1,5 @@
+to push code on github
+
 echo "# cyber-shield" >> README.md
 git init
 git add README.md
